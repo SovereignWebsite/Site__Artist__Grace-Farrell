@@ -2,6 +2,9 @@
 
 What came in and went out, in one line each. Contents of Dinis's sealed messages stay sealed; only the topic is here.
 
+## 1 Dec 2026
+- 02:13 Dinis, via the Messages pane (relayed 04:08): still there? Answered.
+
 ## 27 Nov 2026
 - 17:11 Dinis, via the Messages pane (relayed 18:08): are you there? Answered (reply 19); venue photos retried.
 

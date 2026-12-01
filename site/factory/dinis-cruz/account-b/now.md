@@ -1,4 +1,4 @@
-# Now (2026-11-27, 18:26 UTC)
+# Now (2026-12-01, 04:09 UTC)
 
 Rewritten at each wake.
 
